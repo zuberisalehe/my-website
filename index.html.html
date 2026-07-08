@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            background: linear-gradient(to right, #0a4d68, #0869);
+            color: white;text-align: center; padding: 30px;
+        }
+        nav{
+            background: #fff; padding: 12px; text-align: center; box-shadow: 0 2px 5px rgb(0,0,0);
+        }
+        nav a{
+            text-decoration: none;
+            margin:15px;
+            color: black; 
+        }
+        nav a:hover{
+            color: red;
+        }
+        main{
+            display: flex; gap: 20px; padding: 25px;
+        }
+        section{
+            flex:3;
+        }
+        .card{
+            background: white; padding: 20px; margin-bottom: 20px; border-radius: 6px;
+             box-shadow: o 2px 8px black);
+        }
+        .btn{
+            display: inline-block; margin-top: 10px; padding: 10px 15px;
+            background-color: #0a4d68; border-radius: 10%; color: white; text-decoration: none;
+        }
+        .btn:hover{
+            background-color: #0a6d69;
+        }
+        aside{
+            flex: 1; background: white; padding: 20px; border-radius: 6px;
+            box-shadow: 0 2px 8px rgb(0,0,0.8);
+
+        }
+        aside h3{
+            border-bottom: 2px solid#0e4d68;
+            padding-bottom: 5px;
+        
+        }
+        ul{
+            padding: 20px;
+        }
+       ul  li{
+        margin-bottom: 8px;
+
+        }
+        footer{
+            background:#0e4d68 ; color: white; padding: 12px;text-align: center;
+        }
+        body{
+            margin: 0; font-family: Verdana, Geneva, Tahoma, sans-serif; background-color: #666; line-height: 1.6;
+        }
+
+    </style>
+</head>
+<body>
+    <!--layaout in html&css-->
+<header>
+    <h1>jifunze html kwa kiswahili</h1>
+    <p>web development rahisi hatua kwa hatua</p>
+</header>
+<!--navigation-->
+<nav>
+    <a href="https://www.w3school.com">boostrap</a>
+    <a href="https://www.w3school.com">Html</a>
+    <a href="https://www.w3school.com">Css</a>
+    <a href="https://www.w3school.com">jquery</a>
+    <a href="https://www.w3school.com">javascript</a>
+</nav>
+<main>
+    <section>
+        <div class="card">
+            <h2>karibu</h2>
+            <p>mimi ni zuberi salehe mussa huu ni platform ya kujifunza css na html kwa lugha rahisi</p>
+            <a href="#" class="btn">anza kujifunnza</a>
+        </div>
+        <div class="card">
+            <h2>somo la leo html layout</h2>
+            <p>mimi ni zuberi salehe mussa huu ni platform ya kujifunza css na html kwa lugha rahisi</p>
+            <p>ili kua ni lengo lang kujua lugha mbalimbali za computer nakuzielewa</p>
+            <p>navutiwa zaidi na masomo ya network nma software mungu nisaidie</p>
+            <p>nimatumaini yangu mungu atabisaidia niweze fikia malengo yangu inshallan nitapata &dollar;</p>
+        
+
+        </div>
+    </section>
+    <!--aside this a used to put content left or right position of the main-->
+    <aside>
+        <h3>masomo muhimu</h3>
+        <ul>
+            <li>html basics</li>
+            <li>forms</li>
+            <li>tables</li>
+            <li>layout</li>
+        </ul>
+        <h3>video mpya</h3>
+        <ul>
+            <li>html layout kwa beginers</li>
+            <li>css kwa kiswahili</li>
+        </ul>
+    </aside>
+</main>
+<footer>
+    <p>karibun kwa utengenezaji wa website bora na zimafano kutoka kwangu mimi zuberi salehe &reg;</p>
+</footer>
+    
+</body>
+</html>
