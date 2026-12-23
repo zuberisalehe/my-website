@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zuberisalehe.github.io/my-website/sitemap.xml
