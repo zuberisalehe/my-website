@@ -1,6 +1,6 @@
-# Zuberisalehe — portfolio ya miradi
+# Zuberi / Mayonga — portfolio ya Zuberisalehe
 
-Mimi ni Zuberisalehe. Hapa ndipo ninapokusanya miradi yangu ya programu inayohusiana na biashara, huduma za jamii na matumizi ya kila siku.
+Mimi ni Zuberi / Mayonga, ninayetumia handle ya GitHub zuberisalehe. Hapa ndipo ninapokusanya miradi yangu ya programu inayohusiana na biashara, huduma za jamii na matumizi ya kila siku.
 
 **Portfolio:** [zuberisalehe.github.io/my-website](https://zuberisalehe.github.io/my-website/)  
 **GitHub:** [github.com/zuberisalehe](https://github.com/zuberisalehe)
@@ -14,6 +14,6 @@ Mimi ni Zuberisalehe. Hapa ndipo ninapokusanya miradi yangu ya programu inayohus
 
 ## About
 
-Zuberisalehe shares practical software projects for business and community workflows. Visit the GitHub repositories for source code, setup notes, and project details.
+Zuberi / Mayonga (GitHub: zuberisalehe) shares practical software projects for business and community workflows. Visit the GitHub repositories for source code, setup notes, and project details.
 
 This portfolio is published with GitHub Pages.
